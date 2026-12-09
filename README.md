@@ -342,7 +342,6 @@ git remote add origin https://github.com/<your-username>/<your-repo-name>.git
 # 6. Push to GitHub
 git push -u origin main
 ```
-
 ---
 
 ## 📜 Digital Public Good Compliance & License
